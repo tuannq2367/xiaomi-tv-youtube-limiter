@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/tv_bg"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="48dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="@string/blocked_title"
+        android:textColor="@color/tv_danger"
+        android:textSize="32sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvBlockedDetail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        android:maxWidth="700dp"
+        android:textColor="@color/tv_text_primary"
+        android:textSize="20sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:gravity="center"
+        android:maxWidth="700dp"
+        android:text="@string/blocked_adult_note"
+        android:textColor="@color/tv_success"
+        android:textSize="18sp" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="36dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnBlockedFptPlay"
+            android:layout_width="220dp"
+            android:layout_height="64dp"
+            android:layout_marginEnd="16dp"
+            android:background="@drawable/tv_button_bg"
+            android:focusable="true"
+            android:text="@string/btn_blocked_fpt_play"
+            android:textAllCaps="false"
+            android:textColor="@color/tv_text_primary"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnBlockedHome"
+            android:layout_width="220dp"
+            android:layout_height="64dp"
+            android:layout_marginEnd="16dp"
+            android:background="@drawable/tv_button_bg"
+            android:focusable="true"
+            android:text="@string/btn_blocked_home"
+            android:textAllCaps="false"
+            android:textColor="@color/tv_text_primary"
+            android:textSize="18sp" />
+
+        <Button
+            android:id="@+id/btnBlockedParentUnlock"
+            android:layout_width="240dp"
+            android:layout_height="64dp"
+            android:background="@drawable/tv_button_bg"
+            android:focusable="true"
+            android:text="@string/btn_blocked_parent_unlock"
+            android:textAllCaps="false"
+            android:textColor="@color/tv_text_primary"
+            android:textSize="18sp" />
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Giới hạn YouTube TV</string>
+    <string name="accessibility_service_label">Bảo vệ giới hạn giờ YouTube</string>
+    <string name="accessibility_service_desc">Tự động nhận biết khi trẻ mở YouTube và khóa khi hết 2 giờ/ngày. Không ảnh hưởng đến FPT Play hay các ứng dụng khác.</string>
+
+    <string name="notification_channel_name">Theo dõi thời gian xem YouTube</string>
+    <string name="notification_channel_desc">Đếm thời gian xem YouTube hàng ngày trên Xiaomi TV</string>
+    <string name="notification_remaining_format">YouTube còn lại hôm nay: %1$s</string>
+
+    <string name="main_title">Quản lý giờ xem YouTube</string>
+    <string name="main_subtitle">Mặc định giới hạn 2 giờ/ngày cho YouTube. FPT Play và các ứng dụng khác luôn xem bình thường.</string>
+    <string name="usage_summary_format">Đã xem hôm nay: %1$s / %2$s</string>
+    <string name="remaining_format">Thời gian còn lại: %1$s</string>
+    <string name="status_unlocked_today">Đang mở khóa YouTube cả ngày hôm nay</string>
+    <string name="status_time_exceeded">Đã hết giờ xem YouTube hôm nay</string>
+
+    <string name="btn_parent_settings">Cài đặt Phụ huynh (PIN)</string>
+    <string name="btn_open_fpt_play">Mở FPT Play (Người lớn)</string>
+    <string name="fpt_play_not_found">Không tìm thấy ứng dụng FPT Play trên TV này.</string>
+
+    <string name="perm_section_title">Quyền hệ thống cần cấp (1 lần duy nhất)</string>
+    <string name="perm_usage_label">1. Quyền xem thời gian sử dụng ứng dụng</string>
+    <string name="perm_overlay_label">2. Quyền hiển thị trên ứng dụng khác</string>
+    <string name="perm_access_label">3. Dịch vụ Trợ năng (Khóa tức thì - Khuyên dùng)</string>
+    <string name="perm_granted">Đã cấp ✓</string>
+    <string name="perm_missing">Chưa cấp ✗</string>
+    <string name="perm_granted_optional">Đang bật ✓</string>
+    <string name="perm_missing_optional">Chưa bật (Tùy chọn)</string>
+    <string name="btn_grant">Cấp quyền</string>
+    <string name="permission_adb_hint">TV Xiaomi ẩn mục này trong Cài đặt. Vui lòng cấp quyền qua ADB theo hướng dẫn.</string>
+
+    <string name="warning_5_minutes">Thông báo: Chỉ còn 5 phút xem YouTube hôm nay!</string>
+    <string name="warning_1_minute">Thông báo: Chỉ còn 1 phút xem YouTube hôm nay!</string>
+
+    <string name="blocked_title">Đã hết giờ xem YouTube hôm nay!</string>
+    <string name="blocked_detail_format">Trẻ em chỉ được xem YouTube tối đa %1$d phút mỗi ngày. Thời gian sẽ tự động đặt lại vào 00:00 ngày mai.</string>
+    <string name="blocked_adult_note">Người lớn vẫn có thể mở FPT Play hoặc các ứng dụng TV khác bình thường.</string>
+    <string name="btn_blocked_fpt_play">Mở FPT Play</string>
+    <string name="btn_blocked_home">Về màn hình chính TV</string>
+    <string name="btn_blocked_parent_unlock">Phụ huynh mở khóa (PIN)</string>
+
+    <string name="pin_dialog_title">Nhập mã PIN Phụ huynh (Mặc định: 0000)</string>
+    <string name="pin_new_title">Nhập mã PIN mới (4 chữ số)</string>
+    <string name="pin_wrong">Mã PIN không đúng!</string>
+    <string name="pin_saved">Đã lưu mã PIN mới</string>
+    <string name="cancel">Hủy</string>
+    <string name="backspace">Xóa</string>
+
+    <string name="unlock_options_title">Tùy chọn Phụ huynh</string>
+    <string name="unlock_option_plus_30">Thêm 30 phút hôm nay</string>
+    <string name="unlock_option_plus_60">Thêm 60 phút hôm nay</string>
+    <string name="unlock_option_today">Mở khóa YouTube cả ngày hôm nay</string>
+    <string name="unlock_option_settings">Mở Cài đặt chi tiết</string>
+    <string name="bonus_30_added">Đã thêm 30 phút xem YouTube hôm nay</string>
+    <string name="bonus_60_added">Đã thêm 60 phút xem YouTube hôm nay</string>
+    <string name="unlocked_today_toast">Đã mở khóa YouTube cho đến hết hôm nay</string>
+
+    <string name="settings_title">Cài đặt Phụ huynh</string>
+    <string name="settings_limit_label">Giới hạn YouTube mỗi ngày:</string>
+    <string name="limit_hours_only">%1$d giờ / ngày</string>
+    <string name="limit_hours_mins">%1$d giờ %2$d phút / ngày</string>
+    <string name="settings_today_stats">Đã xem hôm nay: %1$s | Thưởng thêm: %2$d phút</string>
+    <string name="btn_minus_15">-15 phút</string>
+    <string name="btn_plus_15">+15 phút</string>
+    <string name="btn_preset_120">Mặc định 2 giờ</string>
+    <string name="btn_bonus_30">Thưởng +30 phút hôm nay</string>
+    <string name="btn_reset_today">Đặt lại giờ đã xem hôm nay</string>
+    <string name="reset_today_done">Đã đặt lại thời gian hôm nay về 0</string>
+    <string name="switch_unlock_today">Mở khóa YouTube cả ngày hôm nay</string>
+    <string name="switch_smarttube">Giới hạn cả SmartTube (nếu có cài)</string>
+    <string name="btn_change_pin">Đổi mã PIN Phụ huynh</string>
+    <string name="btn_back">Quay lại</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.XiaomiTVYouTubeLimiter" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/tv_bg</item>
+        <item name="android:colorBackground">@color/tv_bg</item>
+        <item name="android:textColor">@color/tv_text_primary</item>
+        <item name="colorAccent">@color/tv_accent</item>
+    </style>
+
+    <style name="Theme.XiaomiTV.Dialog" parent="Theme.AppCompat.Dialog.Alert">
+        <item name="android:windowBackground">@color/tv_card</item>
+        <item name="android:textColor">@color/tv_text_primary</item>
+        <item name="colorAccent">@color/tv_accent</item>
+    </style>
+</resources>
