@@ -3,20 +3,25 @@ package com.xiaomitv.youtubelimiter
 import android.app.AlertDialog
 import android.content.Intent
 import android.os.Bundle
+import android.speech.tts.TextToSpeech
 import android.widget.Toast
 import androidx.activity.OnBackPressedCallback
 import androidx.appcompat.app.AppCompatActivity
 import com.xiaomitv.youtubelimiter.databinding.ActivityBlockedBinding
+import java.util.Locale
 
 /**
  * Full-screen TV lock screen shown when YouTube's daily limit is reached.
- * Adults can still launch FPT Play directly, return to TV Home, or enter the
- * Parent PIN to grant extra time.
+ * Displays the Vietnamese police officer warning, speaks the Vietnamese reminder
+ * aloud via TextToSpeech, and keeps Home / Parent PIN controls compact in the
+ * bottom-right corner.
  */
-class BlockedActivity : AppCompatActivity() {
+class BlockedActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
 
     private lateinit var binding: ActivityBlockedBinding
     private lateinit var prefs: PrefsManager
+    private var tts: TextToSpeech? = null
+    private var ttsReady = false
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -24,6 +29,7 @@ class BlockedActivity : AppCompatActivity() {
         setContentView(binding.root)
 
         prefs = PrefsManager(this)
+        tts = TextToSpeech(this, this)
 
         // Prevent children from pressing Back on the TV remote to return to YouTube
         onBackPressedDispatcher.addCallback(this, object : OnBackPressedCallback(true) {
@@ -37,14 +43,6 @@ class BlockedActivity : AppCompatActivity() {
             prefs.getDailyLimitMinutes()
         )
 
-        binding.btnBlockedFptPlay.setOnClickListener {
-            if (AppLauncherHelper.launchFptPlay(this)) {
-                finish()
-            } else {
-                Toast.makeText(this, R.string.fpt_play_not_found, Toast.LENGTH_LONG).show()
-            }
-        }
-
         binding.btnBlockedHome.setOnClickListener {
             AppLauncherHelper.goHome(this)
             finish()
@@ -56,7 +54,12 @@ class BlockedActivity : AppCompatActivity() {
             }
         }
 
-        binding.btnBlockedFptPlay.requestFocus()
+        binding.btnBlockedHome.requestFocus()
+    }
+
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        speakWarning()
     }
 
     override fun onResume() {
@@ -64,6 +67,34 @@ class BlockedActivity : AppCompatActivity() {
         if (!prefs.isTimeExceeded()) {
             finish()
         }
+    }
+
+    override fun onInit(status: Int) {
+        if (status == TextToSpeech.SUCCESS) {
+            val viLocale = Locale("vi", "VN")
+            val result = tts?.setLanguage(viLocale)
+            if (result == TextToSpeech.LANG_MISSING_DATA ||
+                result == TextToSpeech.LANG_NOT_SUPPORTED
+            ) {
+                tts?.language = Locale.getDefault()
+            }
+            tts?.setSpeechRate(0.95f)
+            ttsReady = true
+            speakWarning()
+        }
+    }
+
+    private fun speakWarning() {
+        if (!ttsReady) return
+        val message = getString(R.string.blocked_tts_message)
+        tts?.speak(message, TextToSpeech.QUEUE_FLUSH, null, "youtube_limit_warning")
+    }
+
+    override fun onDestroy() {
+        tts?.stop()
+        tts?.shutdown()
+        tts = null
+        super.onDestroy()
     }
 
     private fun showParentUnlockOptions() {

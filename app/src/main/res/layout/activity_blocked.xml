@@ -1,83 +1,112 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/tv_bg"
-    android:gravity="center"
-    android:orientation="vertical"
-    android:padding="48dp">
+    android:padding="40dp">
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:gravity="center"
-        android:text="@string/blocked_title"
-        android:textColor="@color/tv_danger"
-        android:textSize="32sp"
-        android:textStyle="bold" />
-
-    <TextView
-        android:id="@+id/tvBlockedDetail"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:gravity="center"
-        android:maxWidth="700dp"
-        android:textColor="@color/tv_text_primary"
-        android:textSize="20sp" />
-
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="10dp"
-        android:gravity="center"
-        android:maxWidth="700dp"
-        android:text="@string/blocked_adult_note"
-        android:textColor="@color/tv_success"
-        android:textSize="18sp" />
-
+    <!-- Centerpiece: Police Officer Illustration + Warning Message -->
     <LinearLayout
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="36dp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="36dp"
         android:gravity="center"
         android:orientation="horizontal">
 
-        <Button
-            android:id="@+id/btnBlockedFptPlay"
-            android:layout_width="220dp"
-            android:layout_height="64dp"
-            android:layout_marginEnd="16dp"
-            android:background="@drawable/tv_button_bg"
-            android:focusable="true"
-            android:text="@string/btn_blocked_fpt_play"
-            android:textAllCaps="false"
-            android:textColor="@color/tv_text_primary"
-            android:textSize="18sp"
-            android:textStyle="bold" />
+        <ImageView
+            android:id="@+id/ivPoliceStop"
+            android:layout_width="280dp"
+            android:layout_height="280dp"
+            android:layout_marginEnd="36dp"
+            android:contentDescription="@string/blocked_badge"
+            android:scaleType="centerCrop"
+            android:src="@drawable/img_police_stop" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="#33EF4444"
+                android:paddingStart="12dp"
+                android:paddingTop="4dp"
+                android:paddingEnd="12dp"
+                android:paddingBottom="4dp"
+                android:text="@string/blocked_badge"
+                android:textColor="#FCA5A5"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="@string/blocked_title"
+                android:textColor="@color/tv_text_primary"
+                android:textSize="32sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvBlockedDetail"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:textColor="@color/tv_text_secondary"
+                android:textSize="19sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/blocked_adult_note"
+                android:textColor="@color/tv_success"
+                android:textSize="16sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Compact Controls in Bottom-Right Corner -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:background="@color/tv_card"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="8dp">
 
         <Button
             android:id="@+id/btnBlockedHome"
-            android:layout_width="220dp"
-            android:layout_height="64dp"
-            android:layout_marginEnd="16dp"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:layout_marginEnd="8dp"
             android:background="@drawable/tv_button_bg"
             android:focusable="true"
+            android:minWidth="120dp"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
             android:text="@string/btn_blocked_home"
             android:textAllCaps="false"
             android:textColor="@color/tv_text_primary"
-            android:textSize="18sp" />
+            android:textSize="14sp" />
 
         <Button
             android:id="@+id/btnBlockedParentUnlock"
-            android:layout_width="240dp"
-            android:layout_height="64dp"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
             android:background="@drawable/tv_button_bg"
             android:focusable="true"
+            android:minWidth="140dp"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
             android:text="@string/btn_blocked_parent_unlock"
             android:textAllCaps="false"
             android:textColor="@color/tv_text_primary"
-            android:textSize="18sp" />
+            android:textSize="14sp" />
     </LinearLayout>
 
-</LinearLayout>
+</FrameLayout>

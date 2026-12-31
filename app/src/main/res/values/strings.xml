@@ -33,12 +33,13 @@
     <string name="warning_5_minutes">Thông báo: Chỉ còn 5 phút xem YouTube hôm nay!</string>
     <string name="warning_1_minute">Thông báo: Chỉ còn 1 phút xem YouTube hôm nay!</string>
 
-    <string name="blocked_title">Đã hết giờ xem YouTube hôm nay!</string>
-    <string name="blocked_detail_format">Trẻ em chỉ được xem YouTube tối đa %1$d phút mỗi ngày. Thời gian sẽ tự động đặt lại vào 00:00 ngày mai.</string>
-    <string name="blocked_adult_note">Người lớn vẫn có thể mở FPT Play hoặc các ứng dụng TV khác bình thường.</string>
-    <string name="btn_blocked_fpt_play">Mở FPT Play</string>
-    <string name="btn_blocked_home">Về màn hình chính TV</string>
-    <string name="btn_blocked_parent_unlock">Phụ huynh mở khóa (PIN)</string>
+    <string name="blocked_badge">CHÚ CÔNG AN NHẮC NHỞ</string>
+    <string name="blocked_title">Đã hết giờ xem YouTube rồi nhé!</string>
+    <string name="blocked_tts_message">Đã hết giờ xem youtube rồi nhé</string>
+    <string name="blocked_detail_format">Hôm nay bé đã xem đủ %1$d phút rồi. Tắt TV nghỉ ngơi, ngày mai xem tiếp nhé!</string>
+    <string name="blocked_adult_note">Người lớn có thể về Trang chủ để mở FPT Play hoặc các ứng dụng khác.</string>
+    <string name="btn_blocked_home">Trang chủ</string>
+    <string name="btn_blocked_parent_unlock">PIN Phụ huynh</string>
 
     <string name="pin_dialog_title">Nhập mã PIN Phụ huynh (Mặc định: 0000)</string>
     <string name="pin_new_title">Nhập mã PIN mới (4 chữ số)</string>
